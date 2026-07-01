@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0495/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說穰麌梨童女經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1264b.xml
+    old_id: T21n1264b
+hash: sha256:a3f7dc38943778d43513b3cce66611a9936b6a079ce76eba6011b3051cff2943
