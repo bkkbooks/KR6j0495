@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0495/v1
 canonical_location: https://kanripo.org/bkk/KR6j0495/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說穰麌梨童女經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0495_000.yaml, hash: 'sha256:a3f7dc38943778d43513b3cce66611a9936b6a079ce76eba6011b3051cff2943'}
-  - {seq: 1, filename: KR6j0495_001.yaml, hash: 'sha256:dc4198d44f08683b0e84af62fdce138fa08d957d8830238924de4d89f72a338e'}
+  - {seq: 1, filename: KR6j0495_001.yaml, hash: 'sha256:c0e551d62e3e840212aac90cccd3898380911f97d4f20e20c48c9900e1146ae5'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0495_000.markers.yaml, hash: 'sha256:5dc51f38cb5e95f32ca1ee6307ffbffa32325d973d91d7e39a7a46f5871ce726'}
-  - {seq: 1, role: markers, filename: assets/KR6j0495_001.markers.yaml, hash: 'sha256:4a8182c6317d50a413c0cd92f26bd536c4a9653b0e6f920f376c5098d1b274ce'}
+  - {seq: 1, role: markers, filename: assets/KR6j0495_001.markers.yaml, hash: 'sha256:fd645099207702b283f547186510a08f9c43d41f8a0957c939916d8eb47108b6'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 佛說穰麌梨童女經
   type: juan
   level: 1
-hash: sha256:b36b354d8c789c6eb6658fb8e9a4eb2bc10823ce4403453a63ba9ffc5e86788c
+hash: sha256:ee9d9fc1c4871b7079b0689a0fef9cf43c27edc6a07b72ae0327e7428e082a9b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
